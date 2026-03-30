@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Bsid Trucking",
+    "slug": "bsid-trucking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/gemini-generated-image-2t97r12t97r12t97-1.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/gemini-generated-image-2t97r12t97r12t97-1.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.bsidtrucking.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "platforms": ["android", "ios", "web"]
+  }
+}
