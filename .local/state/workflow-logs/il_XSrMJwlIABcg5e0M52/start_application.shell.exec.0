@@ -1,0 +1,42 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+[1G[0K12:34:16 PM [express] serving on port 5000
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m12:34:57 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: Cannot find package '@babel/traverse' imported from /home/runner/workspace/node_modules/@replit/vite-plugin-cartographer/dist/index.mjs[39m
+  Plugin: [35m@replit/vite-plugin-cartographer[39m
+  File: [36m/home/runner/workspace/node_modules/vite/dist/client/client.mjs[39m
+      at packageResolve (node:internal/modules/esm/resolve:873:9)
+      at moduleResolve (node:internal/modules/esm/resolve:946:18)
+      at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+      at nextResolve (node:internal/modules/esm/hooks:864:28)
+      at resolveBase (file:///home/runner/workspace/node_modules/@esbuild-kit/esm-loader/dist/esm/index.mjs?1774874055903:2:3744)
+      at resolveDirectory (file:///home/runner/workspace/node_modules/@esbuild-kit/esm-loader/dist/esm/index.mjs?1774874055903:2:4243)
+      at resolveTsPaths (file:///home/runner/workspace/node_modules/@esbuild-kit/esm-loader/dist/esm/index.mjs?1774874055903:2:4984)
+      at resolve (file:///home/runner/workspace/node_modules/@esbuild-kit/esm-loader/dist/esm/index.mjs?1774874055903:2:5361)
+      at nextResolve (node:internal/modules/esm/hooks:864:28)
+      at Hooks.resolve (node:internal/modules/esm/hooks:306:30)
+[1G[0K⠙[1G[0K
